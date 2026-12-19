@@ -1,0 +1,16 @@
+741824500ed73df9183500c471a99d73a17da8ef60664b7612e83975705b3898 *bin\fallback\api-ms-win-core-winrt-string-orig.dll
+ee5d5dcdd79310991776dfca6a7d3edf38757ba72cb2dbce6715649b884bcb65 *bin\fallback\p_olb.dll
+af91179bf827728f12f92cb1b379475b3b445cfb6079aabd6f5200e00080e13f *bin\game\ws2fx.dll
+93218a9ccf8218befdbe96ba9d9542b8b8036a26a92922d57bfb7cd3a4f724e2 *bin\system32\api-ms-win-core-libraryloader-l1-2-0.dll
+3a7daf737ef85f8985aa680518fbccc9ed8ea38e5fefac6d455ca421ee6d9705 *bin\system32\api-ms-win-core-version-l1-1-0.dll
+1b3ee1a5656498b2279d0e731a393fae3f79f483430366e9a6b47d2358ef7157 *bin\system32\api-ms-win-core-winrt-l1-1-0.dll
+8eaed75707869a8323a5806e61c6b57d908b3307b54519bda666f141b7be51ed *bin\system32\api-ms-win-core-winrt-string-l1-1-0.dll
+2c6e6f0904916739f27692cf13d02528f33d99fee9e73136e12101ffb9860e44 *bin\system32\api-ms-win-eventing-classicprovider-l1-1-0.dll
+7c620be0723f7552a639489beb598d11c9bcf191099699728f5d40b8de7d80c8 *bin\system32\api-ms-win-eventing-provider-l1-1-0.dll
+93188fa731313789f7cc26f313533ee37c0698549349668a5c6b0cd899621fde *bin\templates\appmanifest_813780.acf
+95e625dec0d8fa65093f4b911d694b13b1cfc49397912519644da34cb7deab11 *diagnose.ps1
+d23f694cc3d2cdf1e69228438941add4bf8d5fc01b30f00cf288029984817a4b *install.ps1
+0adf243ba4254bad689d11d7d077ef0b80ff1341e410e8d795a3900d89dc4ccb *lib\kit_lib.ps1
+fef8e40a06995f214a8399ce4769b63c370245056d117340cdad7b6e9bfceade *setup.ps1
+93b6baa543119cd84921b09883a8342392544e221b2e88c0e8d04d87aa4516c1 *uninstall.ps1
+a2dcfd49f9ac4b533ee9250115b6a4f0ad8f25018258c43fe34f84008db20c66 *verify.ps1

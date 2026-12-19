@@ -1,0 +1,74 @@
+"AppState"
+{
+	"appid"		"813780"
+	"universe"		"1"
+	"LauncherPath"		"C:\\Program Files\\Steam\\steam.exe"
+	"name"		"Age of Empires II: Definitive Edition"
+	"StateFlags"		"4"
+	"installdir"		"AoE2DE"
+	"LastUpdated"		"1797286482"
+	"LastPlayed"		"1797644236"
+	"SizeOnDisk"		"15828250164"
+	"StagingSize"		"0"
+	"buildid"		"26272505"
+	"LastOwner"		"0"
+	"DownloadType"		"1"
+	"UpdateResult"		"0"
+	"BytesToDownload"		"0"
+	"BytesDownloaded"		"0"
+	"BytesToStage"		"0"
+	"BytesStaged"		"0"
+	"TargetBuildID"		"26272505"
+	"AutoUpdateBehavior"		"0"
+	"AllowOtherDownloadsWhileRunning"		"0"
+	"ScheduledAutoUpdate"		"0"
+	"FullValidateAfterNextUpdate"		"1"
+	"InstalledDepots"
+	{
+		"813781"
+		{
+			"manifest"		"3301387779168070924"
+			"size"		"1945855009"
+		}
+		"813782"
+		{
+			"manifest"		"7112408361918135643"
+			"size"		"2801261574"
+		}
+		"813783"
+		{
+			"manifest"		"6634091188630956531"
+			"size"		"1026140124"
+		}
+		"813784"
+		{
+			"manifest"		"8028521253950197829"
+			"size"		"9188593842"
+		}
+		"813787"
+		{
+			"manifest"		"2073695665921061757"
+			"size"		"866399615"
+		}
+	}
+	"InstallScripts"
+	{
+		"813781"		"813780_install.vdf"
+	}
+	"SharedDepots"
+	{
+		"228988"		"228980"
+		"228989"		"228980"
+		"228990"		"228980"
+	}
+	"UserConfig"
+	{
+		"DisabledDLC"		"1557210,1869820,1389240"
+		"language"		"russian"
+	}
+	"MountedConfig"
+	{
+		"DisabledDLC"		"1557210,1869820,1389240"
+		"language"		"russian"
+	}
+}
