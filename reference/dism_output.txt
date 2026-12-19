@@ -1,0 +1,80 @@
+
+Cистема DISM
+Версия: 6.1.7601.24499
+
+Версия образа: 6.1.7601.24499
+
+Список пакетов:
+
+
+----------------------------------------------------------------------------------------------------- | ----------- | --------------- | ----------------
+Удостоверение пакета                                                                                  | Состояние   | Тип выпуска     | Время установки 
+----------------------------------------------------------------------------------------------------- | ----------- | --------------- | ----------------
+Microsoft-Windows-ApplicationServer-BPA-Package-TopLevel~31bf3856ad364e35~amd64~~7.1.7600.16400       | Установлен  | Update          | 16.12.2026 21:44
+Microsoft-Windows-Client-Refresh-LanguagePack-Package~31bf3856ad364e35~amd64~ru-RU~6.1.7601.17514     | Установлен  | Language Pack   | 16.12.2026 22:24
+Microsoft-Windows-CodecPack-Basic-Package~31bf3856ad364e35~amd64~~6.1.7601.17514                      | Установлен  | Feature Pack    | 21.11.2010 3:40 
+Microsoft-Windows-Foundation-Package~31bf3856ad364e35~amd64~~6.1.7601.17514                           | Установлен  | Foundation      | 21.11.2010 3:40 
+Microsoft-Windows-IE-Troubleshooters-Package~31bf3856ad364e35~amd64~en-US~6.1.7601.17514              | Заменен     | Language Pack   | 21.11.2010 3:40 
+Microsoft-Windows-IE-Troubleshooters-Package~31bf3856ad364e35~amd64~~6.1.7601.17514                   | Заменен     | Feature Pack    | 21.11.2010 3:40 
+Microsoft-Windows-InternetExplorer-LanguagePack~31bf3856ad364e35~amd64~ru-RU~11.2.9600.16428          | Установлен  | Update          | 16.12.2026 22:24
+Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~en-US~8.0.7601.17514       | Заменен     | Language Pack   | 21.11.2010 3:40 
+Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~8.0.7601.17514            | Заменен     | Feature Pack    | 21.11.2010 3:40 
+Microsoft-Windows-InternetExplorer-Package-TopLevel~31bf3856ad364e35~amd64~~11.2.9600.16428           | Установлен  | Update          | 16.12.2026 22:24
+Microsoft-Windows-LocalPack-RU-Package~31bf3856ad364e35~amd64~~6.1.7601.17514                         | Установлен  | Local Pack      | 16.12.2026 22:25
+Microsoft-Windows-PlatformUpdate-Win7-SRV08R2-Package-TopLevel~31bf3856ad364e35~amd64~~7.1.7601.16492 | Установлен  | Update          | 16.12.2026 22:25
+Microsoft-Windows-RDP-BlueIP-Package-TopLevel~31bf3856ad364e35~amd64~~7.2.7601.16415                  | Установлен  | Update          | 16.12.2026 22:25
+Microsoft-Windows-RDP-WinIP-Package-TopLevel~31bf3856ad364e35~amd64~~7.1.7601.16398                   | Установлен  | Update          | 16.12.2026 22:25
+Microsoft-Windows-WSUS-BPA-Package-TopLevel~31bf3856ad364e35~amd64~~7.1.7600.16399                    | Установлен  | Update          | 16.12.2026 21:44
+Package_10_for_KB2386667~31bf3856ad364e35~amd64~~6.1.1.4                                              | Отсутствует | Update          |                 
+Package_for_KB2386667_RTM~31bf3856ad364e35~amd64~~6.1.1.4                                             | Отсутствует | Update          |                 
+Package_for_KB2386667~31bf3856ad364e35~amd64~~6.1.1.4                                                 | Отсутствует | Update          |                 
+Package_for_KB2545698~31bf3856ad364e35~amd64~~6.1.1.3                                                 | Установлен  | Update          | 16.12.2026 21:26
+Package_for_KB2547666~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2574819~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB2603229~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2667402~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB2676562~31bf3856ad364e35~amd64~~6.1.1.3                                                 | Установлен  | Security Update | 16.12.2026 21:44
+Package_for_KB2685811~31bf3856ad364e35~amd64~~6.1.1.11                                                | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB2685813~31bf3856ad364e35~amd64~~6.1.1.11                                                | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB2698365~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB2729094~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB2732059~31bf3856ad364e35~amd64~~6.1.5.1                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2750841~31bf3856ad364e35~amd64~~6.1.1.3                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2761217~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB2813347~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Security Update | 16.12.2026 21:44
+Package_for_KB2834140~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2862330~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB2894844~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB2900986~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB2919469~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2970228~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB2984972~31bf3856ad364e35~amd64~~6.1.1.4                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3004375~31bf3856ad364e35~amd64~~6.1.3.1                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3006137~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Hotfix          | 16.12.2026 21:44
+Package_for_KB3018238~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB3046269~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3059317~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3068708~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB3080149~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB3102429~31bf3856ad364e35~amd64~~6.1.2.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB3125574~31bf3856ad364e35~amd64~~6.1.4.4                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB3138612~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB3156016~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3159398~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3161102~31bf3856ad364e35~amd64~~6.1.1.1                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB3161949~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB3172605~31bf3856ad364e35~amd64~~6.1.1.4                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB3179573~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB3185319~31bf3856ad364e35~amd64~~11.2.1.0                                                | Установлен  | Security Update | 16.12.2026 21:44
+Package_for_KB4019990~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB4474419~31bf3856ad364e35~amd64~~6.1.3.2                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB4490628~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB5010798~31bf3856ad364e35~amd64~~6.1.1.2                                                 | Установлен  | Update          | 16.12.2026 21:44
+Package_for_KB5016892~31bf3856ad364e35~amd64~~6.1.1.14                                                | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB5066150~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Update          | 16.12.2026 22:25
+Package_for_KB5071810~31bf3856ad364e35~amd64~~6.1.1.0                                                 | Установлен  | Security Update | 16.12.2026 22:25
+Package_for_KB976902~31bf3856ad364e35~amd64~~6.1.1.17514                                              | Установлен  | Update          | 21.11.2010 3:01 
+Package_for_RollupFix~31bf3856ad364e35~amd64~~7601.28064.1.3                                          | Заменен     | Security Update | 16.12.2026 22:25
+Package_for_RollupFix~31bf3856ad364e35~amd64~~7601.28117.1.12                                         | Установлен  | Security Update | 16.12.2026 21:44
+
+Операция успешно завершена.
